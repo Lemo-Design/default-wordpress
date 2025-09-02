@@ -1,0 +1,6 @@
+/* Main CSS file with Tailwind imports */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS classes can be added here */

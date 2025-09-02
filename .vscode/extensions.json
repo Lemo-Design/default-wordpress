@@ -1,0 +1,31 @@
+{
+  "recommendations": [
+    // TypeScript support
+    "ms-vscode.vscode-typescript-next",
+
+    // PHP support
+    "bmewburn.vscode-intelephense-client",
+    "xdebug.php-debug",
+
+    // WordPress development
+    "wordpresstools.wordpress-snippets",
+    "wordpresstools.wordpress-coding-standards",
+    "wordpresstools.wordpress-theme-development",
+
+    // Code quality
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+
+    // Git
+    "eamodio.gitlens",
+
+    // File management
+    "ms-vscode.vscode-json",
+    "bradlc.vscode-tailwindcss",
+
+    // Productivity
+    "formulahendry.auto-rename-tag",
+    "christian-kohler.path-intellisense",
+    "ms-vscode.vscode-css-peek"
+  ]
+}
